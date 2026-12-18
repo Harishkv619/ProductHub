@@ -1,0 +1,11 @@
+{
+	"folders": [
+		{
+			"path": "../React/ProductHub-frontend"
+		},
+		{
+			"path": "../Server/ProductHub-backend"
+		}
+	],
+	"settings": {}
+}
