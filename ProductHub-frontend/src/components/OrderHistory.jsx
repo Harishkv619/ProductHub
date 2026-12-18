@@ -11,7 +11,7 @@ const OrderHistory = () => {
     const fetchOrders = async () => {
       try {
         const response = await axios.get(
-          'http://localhost:3000/orders/my-orders',
+          `${import.meta.env.VITE_API_URL}/orders/my-orders`,
           {
             headers: {
               Authorization: `Bearer ${localStorage.getItem('token')}`

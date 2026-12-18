@@ -18,7 +18,10 @@ const secretKey = process.env.JWT_SECRET;
 app.use(express.json());
 
 app.use(cors({
-  origin: 'http://localhost:5173'
+  origin: [
+    'http://localhost:5173',
+    process.env.CLIENT_URL
+  ].filter(Boolean)
 }));
 
 const url = process.env.MONGODB_URL;

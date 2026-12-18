@@ -43,7 +43,7 @@ const Checkout = ({ cart, setCart }) => {
       }));
 
       const response = await axios.post(
-        'http://localhost:3000/orders',
+        `${import.meta.env.VITE_API_URL}/orders`,
         {
           customer,
           items: cart.map(item => ({
